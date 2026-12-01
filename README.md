@@ -4,7 +4,7 @@
 <img src="id-dashboard (1).svg?v=3" alt="ID badge and progress dashboard" width="100%">
 
 
-<img src="stack.svg?v=1" alt="Tech stack" width="100%">
+<img src="stack (1).svg?v=1" alt="Tech stack" width="100%">
 
 
 <a href="https://github.com/MahdiBaccour">
